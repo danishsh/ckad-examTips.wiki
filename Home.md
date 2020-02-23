@@ -7,10 +7,9 @@ Welcome to the ckad-examTips wiki!
 
 <details><summary>show</summary>
 <p>
+
 ***
-
 pod.spec.containers
-
 ***
 
 ```yaml
