@@ -7,13 +7,13 @@ Welcome to the ckad-examTips wiki!
 -----------------------------------------
 pod.spec.containers
 -----------------------------------------
-env:
+`env:
       - name: OPTION
           valueFrom:
               configMapKeyRef:
                      name: options             
                      key: var5
-                     
+`
 # Load complete values of configMap as env variables
 
 
