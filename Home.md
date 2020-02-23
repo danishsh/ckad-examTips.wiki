@@ -5,6 +5,8 @@ Welcome to the ckad-examTips wiki!
 
 # Load specific configMap value as env variable
 
+<details><summary>show</summary>
+<p>
 ***
 
 pod.spec.containers
@@ -19,6 +21,9 @@ env:
                      name: options             
                      key: var5
 ```
+
+</p>
+</details>
 # Load complete values of configMap as env variables
 
 
