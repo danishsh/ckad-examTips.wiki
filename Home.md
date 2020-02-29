@@ -5,6 +5,12 @@ Welcome to the ckad-examTips wiki!
 
 ### _Load specific configMap value as env variable_
 
+<details><summary>kubectl explain pod.spec.containers.env --recursive </summary>
+<p>
+
+</p>
+</details>
+
 <details><summary>show</summary>
 <p>
 
@@ -15,7 +21,7 @@ pod.spec.containers
 ```yaml
 env:
       - name: OPTION
-          valueFrom:
+        valueFrom:
               configMapKeyRef:
                      name: options             
                      key: var5
@@ -54,10 +60,10 @@ pod.spec.containers
 ```yaml
 env: 
     - name: USERNAME
-         valueFrom:
-             secretKeyRef: 
-                  name: mysecret2 
-                  key: username
+      valueFrom:
+         secretKeyRef: 
+             name: mysecret2 
+             key: username
 ```
 
 </p>
