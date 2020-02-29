@@ -35,7 +35,7 @@ pod.spec.containers
 
 ```yaml
 envFrom:
--  configMapRef:
+  -  configMapRef:
           name: anotherone
 ```
 
@@ -54,8 +54,8 @@ pod.spec.containers
 ```yaml
 env: 
     - name: USERNAME
-       valueFrom:
-           secretKeyRef: 
+         valueFrom:
+             secretKeyRef: 
                   name: mysecret2 
                   key: username
 ```
@@ -74,8 +74,8 @@ pod.spec.containers
 
 ```yaml
 envFrom:
--  secretRef:
-             name: anotherone
+   -  secretRef:
+         name: anotherone
 ```
 
 </p>
