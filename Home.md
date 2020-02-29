@@ -42,3 +42,41 @@ envFrom:
 </p>
 </details>
 
+### _Mount specific secret key as env variable_
+
+<details><summary>show</summary>
+<p>
+
+***
+pod.spec.containers
+***
+
+```yaml
+env: 
+    - name: USERNAME
+       valueFrom:
+           secretKeyRef: 
+                  name: mysecret2 
+                  key: username
+```
+
+</p>
+</details>
+
+### _Load complete values of secret as env variables_
+
+<details><summary>show</summary>
+<p>
+
+***
+pod.spec.containers
+***
+
+```yaml
+envFrom:
+-  secretRef:
+             name: anotherone
+```
+
+</p>
+</details>
