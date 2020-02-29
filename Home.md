@@ -7,7 +7,7 @@ Welcome to the ckad-examTips wiki!
 
 <details><summary>kubectl explain pod.spec.containers.env --recursive </summary>
 <p>
-![env-recursive](s3://danishshrawcontent/env-recursive.png)
+![](https://danishshrawcontent.s3.us-east-2.amazonaws.com/env-recursive.png)
 </p>
 </details>
 
