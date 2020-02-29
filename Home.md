@@ -1,9 +1,9 @@
 Welcome to the ckad-examTips wiki!
 
 
-## Tips 1: Proficiency in creating configMap and loading specific config map values / entire configMaps as volumes
+## : Proficiency in creating configMap and loading specific config map values / entire configMaps as volumes
 
-### _Load specific configMap value as env variable_
+### _Tips 1: Load specific configMap value as env variable_
 
 <details><summary>kubectl explain pod.spec.containers.env --recursive </summary>
 <p>
@@ -32,7 +32,7 @@ env:
 </p>
 </details>
 
-### _Load complete values of configMap as env variables_
+### _Tips 2: Load complete values of configMap as env variables_
 
 <details><summary>show</summary>
 <p>
@@ -50,7 +50,7 @@ envFrom:
 </p>
 </details>
 
-### _Mount specific secret key as env variable_
+### _Tips 3: Mount specific secret key as env variable_
 
 <details><summary>show</summary>
 <p>
@@ -71,7 +71,7 @@ env:
 </p>
 </details>
 
-### _Load complete values of secret as env variables_
+### _Tips 4:Load complete values of secret as env variables_
 
 <details><summary>show</summary>
 <p>
@@ -89,7 +89,7 @@ envFrom:
 </p>
 </details>
 
-### _Mount configMap as volume_
+### _Tips 5:Mount configMap as volume_
 
 <details><summary>Show</summary>
 <p>
