@@ -73,7 +73,7 @@ env:
 </p>
 </details>
 
-### _Tips 4:Load complete values of secret as env variables_
+### _Tips 4: Load complete values of secret as env variables_
 
 <details><summary>show</summary>
 <p>
@@ -91,7 +91,7 @@ envFrom:
 </p>
 </details>
 
-### _Tips 5:Mount configMap as volume_
+### _Tips 5: Mount configMap as volume_
 
 <details><summary>Show</summary>
 <p>
@@ -117,4 +117,30 @@ volumeMounts:
    - name: myvolume 
      mountPath: /etc/lala 
 
+```
+
+### _Tips 6: Mount secret as volume_
+
+<details><summary>Show</summary>
+<p>
+
+***
+pod.spec
+***
+
+```yaml
+volumes: 
+   - name: foo 
+     secret: 
+         secretName: mysecret2
+```
+
+***
+pod.spec.containers
+***
+
+```yaml
+volumeMounts: 
+      - name: foo
+        mountPath: /etc/foo
 ```
