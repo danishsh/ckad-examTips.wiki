@@ -1,9 +1,12 @@
-Welcome to the ckad-examTips wiki!
+ConfigMap is an important topic and we must remember yaml snippet to load data into pods 
 
 
 ## : Proficiency in creating configMap and loading specific config map values / entire configMaps as volumes
 
 ### _Tips 1: Load specific configMap value as env variable_
+Determine from scenario if you need to load specific or all values from a configMap; based on which you know
+specific value = pod.spec.containers.env
+all values = pod.spec.containers.envFrom
 
 <details><summary>kubectl explain pod.spec.containers.env --recursive </summary>
 <p>
