@@ -148,3 +148,46 @@ volumeMounts:
 ```
 </p>
 </details>
+
+
+### _Tips 8: Mount ALL (configMap, secret, emptyDir, persistentVolumeClaim) as volume_
+
+<details><summary>Show</summary>
+<p>
+
+***
+pod.spec
+***
+
+```yaml
+volumes: 
+  - name: emptydir
+    emptyDir: {}
+  - name: myconfigmap-vol
+    configmap:
+         name: cmvolume
+  - name: mysecret-vol
+    secret:
+        secretName: mysecret   
+  - name: my-pvc-vol
+    persistentVolumeClaim:
+        claimName: my-pvc
+
+```
+***
+pod.spec.containers
+***
+```yaml
+volumeMount:
+    - name: emptydir
+      mountPath: /etc/edir
+    - name: myconfigmap-vol
+      mountPath: /etc/cm
+    - name: mysecret-vol
+      mountPath: /etc/sec
+    - name: my-pvc-vol
+      mountPath: /etc/pvc
+
+```
+</p>
+</details>
