@@ -149,6 +149,29 @@ volumeMounts:
 </p>
 </details>
 
+### _Tips 7: Mount emptyDir as volume_
+
+<details><summary>Show</summary>
+<p>
+
+***
+pod.spec
+***
+```yaml
+volumes:
+  - name: my-emptydir
+    emptyDir: {}
+```
+***
+pod.spec.containers
+***
+```yaml
+volumeMounts:
+    - mountPath: /tmp/storage
+      name: my-emptydir
+```
+</p>
+</details>
 
 ### _Tips 8: Mount ALL (configMap, secret, emptyDir, persistentVolumeClaim) as volume_
 
