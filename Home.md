@@ -118,6 +118,8 @@ volumeMounts:
      mountPath: /etc/lala 
 
 ```
+</p>
+</details>
 
 ### _Tips 6: Mount secret as volume_
 
@@ -144,3 +146,5 @@ volumeMounts:
       - name: foo
         mountPath: /etc/foo
 ```
+</p>
+</details>
