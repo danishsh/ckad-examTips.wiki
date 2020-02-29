@@ -88,3 +88,31 @@ envFrom:
 
 </p>
 </details>
+
+### _Mount configMap as volume_
+
+<details><summary>Show</summary>
+<p>
+
+***
+pod.spec
+***
+
+```yaml
+volumes: 
+  - name: myvolume 
+    configMap:
+      name: cmvolume 
+
+```
+
+***
+pod.spec.containers
+***
+
+```yaml
+volumeMounts: 
+   - name: myvolume 
+     mountPath: /etc/lala 
+
+```
