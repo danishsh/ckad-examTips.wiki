@@ -231,7 +231,7 @@ securityContext:
 </p>
 </details>
 
-### _Tips 9: Run as a user using SecurityContext at container level_
+### _Tips 10: Run as a user using SecurityContext at container level_
 
 <details><summary>Show</summary>
 <p>
@@ -247,7 +247,7 @@ securityContext:
 </p>
 </details>
 
-### _Tips 10: Set capabilities at container level_
+### _Tips 11: Set capabilities along with security context_
 > **Notes:**
 > capabilities can be set only inside containers
 
