@@ -214,3 +214,55 @@ volumeMount:
 ```
 </p>
 </details>
+
+### _Tips 9: Run as a user using SecurityContext at pod level_
+
+<details><summary>Show</summary>
+<p>
+
+***
+pod.spec
+***
+
+```yaml
+securityContext:
+      runAsUser: 101
+```
+</p>
+</details>
+
+### _Tips 9: Run as a user using SecurityContext at container level_
+
+<details><summary>Show</summary>
+<p>
+
+***
+pod.spec.containers
+***
+
+```yaml
+securityContext:
+      runAsUser: 101
+```
+</p>
+</details>
+
+### _Tips 10: Set capabilities at container level_
+> **Notes:**
+> capabilities can be set only inside containers
+
+<details><summary>Show</summary>
+<p>
+
+***
+pod.spec.containers
+***
+
+```yaml
+securityContext: 
+      capabilities:
+             add: ["NET_ADMIN", "SYS_TIME"]
+```
+</p>
+</details>
+
